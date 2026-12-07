@@ -64,7 +64,10 @@ class BaseModuleService:
         rows.append(entry)
         return entry, []
 
-    def run_action(self, entry_id: int, action: str) -> tuple[dict[str, Any] | None, str]:
+    def run_action(
+        self, entry_id: int, action: str, remark: str | None = None
+    ) -> tuple[dict[str, Any] | None, str]:
+        # remark 供需要参数的动作使用（如异议补件的转办目标地区），基类流转忽略
         with store.edit(self.MODULE):
             return self._run_action(entry_id, action)
 

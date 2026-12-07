@@ -18,6 +18,7 @@ from app.services.lab_accredit import LabAccreditService
 from app.services.data_reporting import DataReportingService
 from app.services.cross_border import CrossBorderService
 from app.services.compensation_fund import CompensationFundService
+from app.services.objection_supplement import ObjectionSupplementService
 from app.services.risk_assessment import RiskAssessmentService
 from app.services.annual_summary import AnnualSummaryService
 
@@ -38,6 +39,7 @@ SERVICES: dict[str, BaseModuleService] = {
     "data_reporting": DataReportingService(),
     "cross_border": CrossBorderService(),
     "compensation_fund": CompensationFundService(),
+    "objection_supplement": ObjectionSupplementService(),
     "risk_assessment": RiskAssessmentService(),
     "annual_summary": AnnualSummaryService(),
 }

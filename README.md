@@ -11,7 +11,7 @@
 .
 ├── frontend/                 Vue 3 + Vite + TypeScript 前端
 │   ├── src/views/WorkbenchView.vue|tsx  全部模块共享工作台
-│   ├── src/data/modules.ts              18个业务模块配置
+│   ├── src/data/modules.ts              19个业务模块配置
 │   ├── src/api/              统一请求封装
 │   └── vite.config.ts        dev server 配置（open: false）
 ├── backend/                  FastAPI（Python） 后端
@@ -66,6 +66,7 @@ npm run dev
 | 信息报送 | `data_reporting` | 报送档案 | 报送单位、报送内容、报送时间 |
 | 跨境联防 | `cross_border` | 联防档案 | 联防区域、参与单位、联防措施 |
 | 扑杀补偿 | `compensation_fund` | 补偿档案 | 关联疫情、补偿对象、扑杀数量 |
+| 异议补件 | `objection_supplement` | 补件档案 | 关联补偿、补偿对象、负责地区 |
 | 风险评估 | `risk_assessment` | 评估报告 | 评估对象、评估病种、风险因素 |
 | 年度总结 | `annual_summary` | 总结报告 | 总结年份、免疫密度、疫情次数 |
 

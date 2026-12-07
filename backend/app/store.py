@@ -120,8 +120,8 @@ class Store:
             },
             "compensation": {
                 "name": "补偿链路",
-                "desc": "扑杀处置→扑杀补偿→信息报送",
-                "modules": ["cull_disposal", "compensation_fund", "data_reporting"],
+                "desc": "扑杀处置→扑杀补偿→异议补件→信息报送",
+                "modules": ["cull_disposal", "compensation_fund", "objection_supplement", "data_reporting"],
             },
             "management": {
                 "name": "管理链路",
@@ -185,7 +185,7 @@ class Store:
             {"id": "supply", "name": "物资链路",
              "modules": ["emergency_supply", "cull_disposal", "disinfect_work"]},
             {"id": "compensation", "name": "补偿链路",
-             "modules": ["cull_disposal", "compensation_fund", "data_reporting"]},
+             "modules": ["cull_disposal", "compensation_fund", "objection_supplement", "data_reporting"]},
             {"id": "management", "name": "管理链路",
              "modules": ["personnel_train", "lab_accredit", "cross_border", "annual_summary"]},
         ]
